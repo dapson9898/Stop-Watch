@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop Watch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 id="hours">00</h1><span>Hrs</span>
+    <h1 id="minutes">00</h1><span>Mins</span>
+    <h1 id="seconds">00</h1><span>Secs</span>
+    <br>
+    <div class="buttons">
+        <button onclick="lap()">Lap</button>
+        <button onclick="start()" id="startButton">Start</button>
+        <button onclick="stop()">Stop</button>
+        <button onclick="clearAll()">clear</button>
+        <button onclick="reset()" disabled id="resetButton">Reset</button>
+    </div>
+
+    <div id="laps">
+    </div>
+
+
+</body>
+<script src="./index.js">
+</script>
+</html>
